@@ -1,0 +1,23 @@
+# Competition data (CC BY-NC-SA 4.0, not redistributed here)
+data/
+*.npz
+*.npy
+train/
+test/
+
+# Model weights and run outputs
+*.pt
+*.pth
+*.ckpt
+submission*.csv
+final_submission.csv
+
+# Credentials: never commit
+kaggle.json
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

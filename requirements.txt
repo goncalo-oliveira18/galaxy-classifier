@@ -1,0 +1,13 @@
+# Versions used on Kaggle (Tesla T4, CUDA 13.0)
+torch==2.11.0
+torchvision
+timm==1.0.30
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python
+matplotlib
+seaborn
+pillow
+tqdm
